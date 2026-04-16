@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מוקד 105 הדיגיטלי - אתם לא לבד</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Quick Exit Button -->
+    <button id="quickExit" class="quick-exit">יציאה מהירה (ESC)</button>
+
+    <!-- Main Heading -->
+    <h1>אתם לא לבד - מוקד 105 הדיגיטלי</h1>
+
+    <!-- Case Tracker -->
+    <div id="caseTracker" class="status">הפנייה התקבלה</div>
+
+    <!-- Bottom-Right Interactive Chatbot -->
+    <div id="chatbot" class="chatbot-sidebar">
+        <div class="chat-header">צ'אט תמיכה 105</div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="message bot">שלום! אני כאן כדי לעזור לך. את/ה לא לבד. ספר/י לי מה קורה?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" class="chat-input" placeholder="הקלד הודעה... (Enter לשליחה)">
+            <button id="chatSend" class="chat-send">ש</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <form id="reportForm">
+            <label>שם מלא:</label>
+            <input type="text" id="fullName" placeholder="שם פרטי ומשפחה" required>
+
+            <label>מספר טלפון:</label>
+            <input type="tel" id="phone" placeholder="050-1234567" required>
+
+            <label>גיל:</label>
+            <input type="number" id="age" placeholder="גילך" min="1" max="120" required>
+
+            <label>עיר מגורים:</label>
+            <select id="city" required>
+                <option value="">בחר עיר</option>
+                <option value="תל אביב">תל אביב</option>
+                <option value="ירושלים">ירושלים</option>
+                <option value="חיפה">חיפה</option>
+                <option value="באר שבע">באר שבע</option>
+                <option value="חדרה">חדרה</option>
+                <option value="אשדוד">אשדוד</option>
+                <option value="ראשון לציון">ראשון לציון</option>
+                <option value="פתח תקווה">פתח תקווה</option>
+                <option value="רמת גן">רמת גן</option>
+                <option value="אשקלון">אשקלון</option>
+                <option value="נתניה">נתניה</option>
+                <option value="בני ברק">בני ברק</option>
+                <option value="חולון">חולון</option>
+                <option value="בית שמש">בית שמש</option>
+                <option value="לוד">לוד</option>
+                <option value="רמלה">רמלה</option>
+                <option value="רעננה">רעננה</option>
+                <option value="אלעד">אלעד</option>
+                <option value="אור יהודה">אור יהודה</option>
+                <option value="גבעתיים">גבעתיים</option>
+                <option value="הרצליה">הרצליה</option>
+                <option value="כפר סבא">כפר סבא</option>
+                <option value="מודיעין">מודיעין</option>
+                <option value="נס ציונה">נס ציונה</option>
+                <option value="ראש העין">ראש העין</option>
+                <option value="רמת השרון">רמת השרון</option>
+                <option value="תל מונד">תל מונד</option>
+                <option value="יבנה">יבנה</option>
+                <option value="גן יבנה">גן יבנה</option>
+                <option value="פרדסיה">פרדסיה</option>
+            </select>
+
+            <label>תיאור המקרה:</label>
+            <textarea id="description" placeholder="תאר את המקרה במילים שלך..." required></textarea>
+
+            <label>העדפת מגדר נציג:</label>
+            <select id="repGender">
+                <option value="">לא משנה</option>
+                <option value="גבר">גבר</option>
+                <option value="אישה">אישה</option>
+            </select>
+
+            <button type="submit">שלח פנייה</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

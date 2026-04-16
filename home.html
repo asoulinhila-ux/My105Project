@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מוקד 105 הדיגיטלי - דף הבית</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="quickExit" class="quick-exit">יציאה מהירה (ESC)</button>
+    <button id="themeToggle" class="theme-toggle" title="החלף נושא">☀️</button>
+
+    <div class="logo-container">
+        <img src="img/105_logo.png" alt="מוקד 105 לוגו" class="logo">
+    </div>
+
+    <div class="home-container">
+        <h1>ברוכים הבאים למוקד 105 הדיגיטלי</h1>
+        <p>אתם לא לבד - אנחנו כאן בשבילכם 24/7</p>
+        
+        <div class="home-buttons">
+            <a href="form.html" class="home-btn form-btn">📋 מלא טופס דיווח</a>
+            <a href="chat.html" class="home-btn">💬 התחל צ'אט תמיכה</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Homepage theme toggle
+        if (document.getElementById('themeToggle')) {
+            const toggleBtn = document.getElementById('themeToggle');
+            const body = document.body;
+
+            function setTheme(theme) {
+                body.setAttribute('data-theme', theme);
+                localStorage.setItem('theme', theme);
+                toggleBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            // Load saved theme
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            setTheme(savedTheme);
+
+            // Toggle
+            toggleBtn.addEventListener('click', () => {
+                const currentTheme = body.getAttribute('data-theme');
+                setTheme(currentTheme === 'dark' ? 'light' : 'dark');
+            });
+        }
+    </script>
+</body>
+</html>
+

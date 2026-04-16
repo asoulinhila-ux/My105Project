@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>צ'אט תמיכה מודרך - מוקד 105</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="quickExit" class="quick-exit">יציאה מהירה (ESC)</button>
+    <a href="home.html" class="home-back">🏠 הבית</a>
+
+    <div class="logo-container">
+        <img src="img/105_logo.png" alt="מוקד 105 לוגו" class="logo">
+    </div>
+
+    <h1>צ'אט תמיכה מודרך</h1>
+    <p class="subtitle">עקוב אחר השלבים - אני אדריך אותך</p>
+
+    <div id="chatbot" class="chatbot scripted-chat">
+        <!-- Messages will be added here -->
+    </div>
+
+    <div class="main-content">
+        <div class="chat-input-container">
+            <input type="text" id="chatInput" placeholder="הקלד תשובה... (Enter לשליחה)" disabled>
+            <button id="chatSend" disabled>שלח ➤</button>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
